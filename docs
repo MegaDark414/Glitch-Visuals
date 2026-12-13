@@ -1,0 +1,11 @@
+{
+  "schema": "1.2.1",
+  "id": "Glitch Visuals",
+  "platforms": {
+    "modrinth": "glitch-visuals",
+  },
+  "modid": "glitch_visuals",
+  "owners": [
+    "MegaDark414"
+  ]
+}
